@@ -1,0 +1,54 @@
+  .navbar-bg {
+    background: rgba(10, 30, 70, 0.45);
+    backdrop-filter: blur(18px);
+    -webkit-backdrop-filter: blur(18px);
+    border-bottom: 1px solid rgba(255, 255, 255, 0.15);
+  }
+
+  .navbar {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    z-index: 1000;
+    height: 50px;
+    background: rgba(0, 0, 0, 0.45);
+    /* Dark transparent */
+    backdrop-filter: blur(15px);
+    -webkit-backdrop-filter: blur(15px);
+    position: fixed;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+  }
+
+  .nav-link:hover {
+    color: #4fc3ff !important;
+  }
+
+  @media (max-width:991px) {
+
+    .navbar {
+      height: auto;
+    }
+
+    .navbar-brand img {
+      height: 35px !important;
+      margin-left: 10px !important;
+    }
+
+    .nav-link {
+      margin-left: 0 !important;
+      text-align: center;
+      padding: 12px;
+    }
+
+  }
+
+  @media(max-width:767px) {
+
+    .home-container {
+
+      padding: 35px 15px;
+
+    }
+
+  }

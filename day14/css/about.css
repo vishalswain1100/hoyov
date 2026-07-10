@@ -1,0 +1,156 @@
+* {
+    padding: 0;
+    margin: 0;
+}
+
+body {
+    background: url("https://www.hoyoverse.com/_nuxt/img/layer-0.2e7f026.png");
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+    background-color: black;
+}
+
+.carousel-item img {
+    height: 100vh;
+    width: 100%;
+    object-fit: cover;
+}
+
+.containnews {
+    background-color: white;
+    width: 100%;
+    height: auto;
+}
+
+.underline {
+    border-bottom: 4px Solid #4fc3ff;
+}
+
+.games {
+    display: flex;
+    justify-content: center;
+    gap: 100px;
+    align-items: center;
+    text-align: center;
+    padding: 50px 0 20px;
+    flex-wrap: wrap;
+}
+
+.game img {
+    width: 75px;
+    border-radius: 22px;
+}
+
+.game p {
+    margin-top: 15px;
+}
+
+.second-row {
+    justify-content: center;
+    gap: 400px;
+    margin-top: 10px;
+    padding-top: 0;
+    padding-bottom: 40px;
+}
+
+.game img {
+    width: 75px;
+    border-radius: 22px;
+}
+
+.game img.hoyomix {
+    width: 180px;
+    border-radius: 0;
+}
+
+.headn {
+    background-image: url("https://media.licdn.com/dms/image/v2/D5616AQGRVAUHiRbhTA/profile-displaybackgroundimage-shrink_200_800/profile-displaybackgroundimage-shrink_200_800/0/1709829319141?e=2147483647&v=beta&t=OeEpMNARlGHU5j0kYxkof_QZD0Q7lr0fO0ppQxPGoZQ");
+    height: 300px;
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+}
+
+.page-title {
+    color: white;
+    font-size: 60px;
+    padding-top: 130px;
+    padding-left: 220px;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+
+.about-text {
+    padding-left: 220px;
+    padding-right: 220px;
+    font-size: 20px;
+    padding-top: 40px;
+    line-height: 1.8;
+}
+
+@media(max-width:991px) {
+
+    .second-row {
+        gap: 80px;
+    }
+
+}
+
+@media(max-width:767px) {
+
+    .game img {
+        width: 60px;
+    }
+
+    .game img.hoyomix {
+        width: 140px;
+    }
+
+}
+
+.about-title {
+    font-size: 42px;
+    padding-left: 220px;
+    padding-top: 60px;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+}
+
+@media (max-width:767px) {
+
+    .page-title {
+        font-size: 38px;
+        padding-left: 20px;
+        padding-top: 90px;
+    }
+
+    .about-title {
+        font-size: 30px;
+        padding-left: 20px;
+        padding-top: 40px;
+    }
+
+    .about-text {
+        padding-left: 20px;
+        padding-right: 20px;
+        font-size: 16px;
+        line-height: 1.8;
+        text-align: justify;
+    }
+
+    .game img {
+        width: 60px;
+    }
+
+    .game img.hoyomix {
+        width: 140px;
+    }
+
+    .games {
+        gap: 35px;
+    }
+
+    .second-row {
+        gap: 35px;
+    }
+
+}

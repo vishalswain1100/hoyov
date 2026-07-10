@@ -1,0 +1,91 @@
+    * {
+        padding: 0;
+        margin: 0;
+    }
+
+    body {
+        background: url("https://www.hoyoverse.com/_nuxt/img/layer-0.2e7f026.png");
+        background-size: cover;
+        background-position: center;
+        background-attachment: fixed;
+        background-color: black;
+    }
+
+    .carousel-item img {
+        height: 100vh;
+        width: 100%;
+        object-fit: cover;
+    }
+
+    .containnews {
+        background: white;
+        width: 100%;
+        min-height: 1600px;
+    }
+
+    .nav-pills .nav-link {
+        color: black;
+        font-size: 24px;
+        font-weight: 500;
+        border-radius: 30px;
+        margin: 0 8px;
+    }
+
+    .nav-pills .nav-link.active {
+        background-color: #6c8cff;
+        color: white;
+    }
+
+    .nav-pills .nav-link:not(.active):hover {
+        background-color: #f2f2f2;
+    }
+
+    .cards {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 70px;
+        justify-content: center;
+
+    }
+
+    .card {
+
+        max-width: 500px;
+        width: 100%;
+
+    }
+
+    @media(max-width:767px) {
+
+        .cards {
+
+            gap: 30px;
+
+        }
+
+    }
+
+
+    .headn {
+        background-image: url("https://media.licdn.com/dms/image/v2/D5616AQGRVAUHiRbhTA/profile-displaybackgroundimage-shrink_200_800/profile-displaybackgroundimage-shrink_200_800/0/1709829319141?e=2147483647&v=beta&t=OeEpMNARlGHU5j0kYxkof_QZD0Q7lr0fO0ppQxPGoZQ");
+        height: 300px;
+        background-repeat: no-repeat;
+        background-size: cover;
+        background-position: center;
+    }
+
+    .news-title {
+        color: white;
+        font-size: 60px;
+        padding-top: 130px;
+        padding-left: 220px;
+    }
+
+    @media(max-width:767px) {
+
+        .news-title {
+            padding-left: 20px;
+            padding-top: 120px;
+            font-size: 40px;
+        }
+    }
